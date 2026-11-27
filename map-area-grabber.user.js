@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Map Area Grabber
-// @namespace    prasteio.maptool
+// @namespace    https://github.com/savvasa/Map-Area-Grabber
 // @version      0.7.1
 // @description  AI-generated (written by Claude, Anthropic's AI). Drag a box on a web map and download that area at the map service's full native detail: lossless PNG, all tiles (ZIP) and an info .md. Saved areas, work log, GPX tracks, dated versions, offline viewer.
 // @homepageURL  https://github.com/savvasa/Map-Area-Grabber
